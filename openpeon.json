@@ -1,0 +1,134 @@
+{
+  "cesp_version": "1.0",
+  "name": "stalker_ua",
+  "display_name": "S.T.A.L.K.E.R. (Ukrainian)",
+  "version": "1.0.0",
+  "description": "Ukrainian voice lines from the S.T.A.L.K.E.R. series",
+  "author": {
+    "name": "Andrii Myronenko",
+    "github": "andrii-myronenko"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "uk",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/barman_hello_1.ogg",
+          "label": "Здорово, Мічений!",
+          "sha256": "7cc3d478107207b3cc102064a6c71cd8b9d03df558e89ba11d2063d2ad6ce9c6"
+        },
+        {
+          "file": "sounds/barman_hello_2.ogg",
+          "label": "Ну що, братуха, як воно?",
+          "sha256": "8f478772bff2b40958b9cb3f5f1dc1feca36a776d7588c77abae0ed9948f3dd3"
+        },
+        {
+          "file": "sounds/barman_hello_3.ogg",
+          "label": "Як справи? То зліва, то справа?",
+          "sha256": "02260114ee5f95963674865913be04797880ffc66a6a227c75ca968b604ca4a6"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/bar_visitor_1.ogg",
+          "label": "Ех, курва, кожен день одне й те саме.",
+          "sha256": "ed288bdb2fbe00b20eb6f7cacdca5e680c1c9c6a4bc8e7cc45b0fee65a4038eb"
+        },
+        {
+          "file": "sounds/bar_visitor_2.ogg",
+          "label": "І коли уже все це закінчиться?",
+          "sha256": "809acf28c52058a5ff5178385e5c68b02fd2f11c8f226fde96cf9c828e00c18c"
+        },
+        {
+          "file": "sounds/bar_visitor_3.ogg",
+          "label": "Ааах, то мабуть доля така",
+          "sha256": "ee825367ea803bc1ce86a3c43a306b78cf261560439632b59a9d8d3aacb41938"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/newbie_idle_2.ogg",
+          "label": "Це знати б раніше, що стільки тягати на собі доведеться...",
+          "sha256": "2fc96d238f75c27c7a0594984d09e1b77992ca96ef0ceb3d57a11b878176f0b3"
+        },
+        {
+          "file": "sounds/newbie_idle_1.ogg",
+          "label": "Втомився я чогось",
+          "sha256": "ee17dfff9c80b663cd8c8661daa5bdf58fbc896d236ec4e9b88613d19666aca9"
+        },
+        {
+          "file": "sounds/newbie_idle_5.ogg",
+          "label": "Ого, здається я знову мозолі натер.",
+          "sha256": "6814462e1b50219b11e8d01edf55e72b287d943cffcfbf4046d859a387787438"
+        },
+        {
+          "file": "sounds/bandit_idle_2.ogg",
+          "label": "І чого б його забодяжить, жрать охота капєц!",
+          "sha256": "3ec5bcdb1ccbd01cf2922559599b1d7329779aa5a5f12a8f7a77d447da81d562"
+        },
+        {
+          "file": "sounds/bandit_idle_3.ogg",
+          "label": "Йолки, заколєбало тут париться. Ні подогріва толкового, ніхріна!",
+          "sha256": "bc218aa8a913c10460a9cb296b9a5f06ce6e239429b18459e55dfa121b59da87"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/newbie_help_1.ogg",
+          "label": "Мамцю, мамцю...",
+          "sha256": "c67111e6f231197de0dffac4a6f9cd5e1608578d87178b4699d4c8f78008cc3a"
+        },
+        {
+          "file": "sounds/bandit_help_2.ogg",
+          "label": "Ай йо, поймав масліну конкрєтно!",
+          "sha256": "1c49c3155e9ff53d8feb9c1a81e5435e71dd843cb4bcfe93327ce136e0af387b"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/bandit_detour_1.ogg",
+          "label": "Братику, прикрий!",
+          "sha256": "f35728395f14a09879f86447d642baa3d1ad462ae60b625fea06def4ac314e56"
+        },
+        {
+          "file": "sounds/newbie_detour_1.ogg",
+          "label": "Прикрий мені спину!",
+          "sha256": "6b6f6f50b350326cae74fce7f828fcb55ec76363b1b5d5f2f30b1a79a3dde85d"
+        },
+        {
+          "file": "sounds/bandit_idle_4.ogg",
+          "label": "Нема жизні, блін. Ніде нема жизні!",
+          "sha256": "3ed375e8f6ee40e5d128094c8c9f4fcea47a713af11462ae9ddcfc8371b40716"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/newbie_idle_4.ogg",
+          "label": "Треба було таки іще банку тушонки взяти.",
+          "sha256": "4e227cd798e3d7e79cc5045811edfa09bb0c71382e68bce7074fdbce9fff72d2"
+        },
+        {
+          "file": "sounds/newbie_idle_3.ogg",
+          "label": "Еее і жерти ж хочеться. Чому тут досі ніхто ригалівки дешевої не вибудував.",
+          "sha256": "ba80db6ce307f6e15d6ce888f1ab288923facc9902bb84beb0b84d93875a92fa"
+        },
+        {
+          "file": "sounds/bandit_idle_1.ogg",
+          "label": "Блін на кармані внатурі голяк. От хоч би олень якийсь попався з хабаром, а лучше з баблом.",
+          "sha256": "6c86db182f583694d2c45aa574b0f778f7e6bde092733f0f984897d276dfc452"
+        }
+      ]
+    }
+  }
+}
